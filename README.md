@@ -1,8 +1,6 @@
 # VedaAI
-<<<<<<< HEAD
 
 AI-powered exam review app that extracts questions from question papers, transcribes handwritten answers, maps them to the right questions, and highlights answer regions on the scanned sheet.
-
 Built for the **VedaAI hiring assessment** — upload a question paper and answer sheet, review mappings with bounding-box highlights, and optionally get AI grading feedback.
 
 ## Features
@@ -126,6 +124,3 @@ For other Node hosts: `npm run build && npm run start`
 ## License
 
 Private — VedaAI hiring assignment submission.
-=======
-AI-powered exam review: extract questions, transcribe handwritten answers with Gemini Vision, map to questions, and highlight regions on the answer sheet. Next.js + TypeScript.
->>>>>>> 259f420efee626de7dbfa2f55f218bf0c4cb6bd1
