@@ -1,4 +1,5 @@
 # VedaAI
+**Live Demo:** -https://veda-ai-lake-tau.vercel.app/home
 
 AI-powered exam review app that extracts questions from question papers, transcribes handwritten answers, maps them to the right questions, and highlights answer regions on the scanned sheet.
 Built for the **VedaAI hiring assessment** — upload a question paper and answer sheet, review mappings with bounding-box highlights, and optionally get AI grading feedback.
